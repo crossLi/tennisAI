@@ -1,0 +1,64 @@
+{
+  "video_path": "/Users/lian/Downloads/202610011639057360026.mp4",
+  "fps": 29.823,
+  "frame_count": 472,
+  "duration_sec": 15.827,
+  "clip_start_sec": 14.057,
+  "clip_end_sec": 15.827,
+  "motion_peak": {
+    "frame_idx": 455,
+    "time_sec": 15.256638418079097,
+    "score": 3.2304797535211267,
+    "smooth_score": 3.3588614463806152
+  },
+  "contact_frame_idx": 455,
+  "contact_time_sec": 15.257,
+  "sheet_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_auto/five_keyframes_sheet.jpg",
+  "phases": [
+    {
+      "phase_code": "01_yinpai",
+      "phase_name": "引拍关键帧",
+      "frame_idx": 435,
+      "video_time_sec": 14.586,
+      "offset_from_contact_sec": -0.671,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_auto/01_yinpai.jpg",
+      "contact_time_sec": 15.257
+    },
+    {
+      "phase_code": "02_qianhui",
+      "phase_name": "前挥关键帧",
+      "frame_idx": 449,
+      "video_time_sec": 15.055,
+      "offset_from_contact_sec": -0.201,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_auto/02_qianhui.jpg",
+      "contact_time_sec": 15.257
+    },
+    {
+      "phase_code": "03_chuqiu",
+      "phase_name": "触球关键帧",
+      "frame_idx": 455,
+      "video_time_sec": 15.257,
+      "offset_from_contact_sec": 0.0,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_auto/03_chuqiu.jpg",
+      "contact_time_sec": 15.257
+    },
+    {
+      "phase_code": "04_suihui",
+      "phase_name": "随挥关键帧",
+      "frame_idx": 465,
+      "video_time_sec": 15.592,
+      "offset_from_contact_sec": 0.335,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_auto/04_suihui.jpg",
+      "contact_time_sec": 15.257
+    },
+    {
+      "phase_code": "05_huanyuan",
+      "phase_name": "还原关键帧",
+      "frame_idx": 465,
+      "video_time_sec": 15.592,
+      "offset_from_contact_sec": 0.335,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_auto/05_huanyuan.jpg",
+      "contact_time_sec": 15.257
+    }
+  ]
+}

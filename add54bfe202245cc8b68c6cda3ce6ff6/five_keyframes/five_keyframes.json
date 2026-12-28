@@ -1,0 +1,51 @@
+{
+  "detected_count": 1,
+  "reason": "候选窗口均被视频边界截断,取挥拍能量最强的一次(第 1 次,能量 0.745)",
+  "candidates": [
+    {
+      "index": 1,
+      "stroke_time": 4.033,
+      "complete": false,
+      "energy": 0.745,
+      "score": 0.745
+    }
+  ],
+  "best": {
+    "index": 1,
+    "stroke_time": 4.033,
+    "start": 2.833,
+    "end": 4.1
+  },
+  "keyframes": [
+    {
+      "phase": "准备",
+      "time": 3.033,
+      "frame": 91,
+      "image": "01_准备.jpg"
+    },
+    {
+      "phase": "前挥",
+      "time": 3.733,
+      "frame": 112,
+      "image": "02_前挥.jpg"
+    },
+    {
+      "phase": "触球",
+      "time": 4.033,
+      "frame": 121,
+      "image": "03_触球.jpg"
+    },
+    {
+      "phase": "随挥",
+      "time": 4.067,
+      "frame": 122,
+      "image": "04_随挥.jpg"
+    },
+    {
+      "phase": "回位",
+      "time": 4.067,
+      "frame": 122,
+      "image": "05_回位.jpg"
+    }
+  ]
+}

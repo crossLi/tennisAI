@@ -1,0 +1,56 @@
+{
+  "video_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/clips/shot_01_02.555s_05.030s.mp4",
+  "video_duration_sec": 2.481,
+  "reason": "按动作顺序抽取五帧，触球帧定位在参考时刻1.335秒。",
+  "provider": "moonshot",
+  "model": "kimi-k3.1-pro-highspeed",
+  "keyframes": [
+    {
+      "phase_code": "01_yinpai",
+      "phase_name": "引拍关键帧",
+      "timestamp_sec": 0.502,
+      "confidence": 0.92,
+      "source": "llm",
+      "frame_idx": 15,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/01_yinpai.jpg"
+    },
+    {
+      "phase_code": "02_qianhui",
+      "phase_name": "前挥关键帧",
+      "timestamp_sec": 1.039,
+      "confidence": 0.88,
+      "source": "llm",
+      "frame_idx": 31,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/02_qianhui.jpg"
+    },
+    {
+      "phase_code": "03_chuqiu",
+      "phase_name": "触球关键帧",
+      "timestamp_sec": 1.335,
+      "confidence": 0.95,
+      "source": "llm",
+      "frame_idx": 40,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/03_chuqiu.jpg"
+    },
+    {
+      "phase_code": "04_suihui",
+      "phase_name": "随挥关键帧",
+      "timestamp_sec": 1.542,
+      "confidence": 0.93,
+      "source": "llm",
+      "frame_idx": 46,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/04_suihui.jpg"
+    },
+    {
+      "phase_code": "05_huanyuan",
+      "phase_name": "还原关键帧",
+      "timestamp_sec": 2.045,
+      "confidence": 0.87,
+      "source": "llm",
+      "frame_idx": 61,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/05_huanyuan.jpg"
+    }
+  ],
+  "raw_response": "{\n  \"reason\": \"按动作顺序抽取五帧，触球帧定位在参考时刻1.335秒。\",\n  \"keyframes\": [\n    {\n      \"phase_code\": \"01_yinpai\",\n      \"phase_name\": \"引拍关键帧\",\n      \"timestamp_sec\": 0.502,\n      \"confidence\": 0.92\n    },\n    {\n      \"phase_code\": \"02_qianhui\",\n      \"phase_name\": \"前挥关键帧\",\n      \"timestamp_sec\": 1.039,\n      \"confidence\": 0.88\n    },\n    {\n      \"phase_code\": \"03_chuqiu\",\n      \"phase_name\": \"触球关键帧\",\n      \"timestamp_sec\": 1.335,\n      \"confidence\": 0.95\n    },\n    {\n      \"phase_code\": \"04_suihui\",\n      \"phase_name\": \"随挥关键帧\",\n      \"timestamp_sec\": 1.542,\n      \"confidence\": 0.93\n    },\n    {\n      \"phase_code\": \"05_huanyuan\",\n      \"phase_name\": \"还原关键帧\",\n      \"timestamp_sec\": 2.045,\n      \"confidence\": 0.87\n    }\n  ]\n}",
+  "elapsed_ms": 54961.0
+}

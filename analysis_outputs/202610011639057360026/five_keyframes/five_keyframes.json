@@ -1,0 +1,42 @@
+[
+  {
+    "phase_code": "01_yinpai",
+    "phase_name": "引拍关键帧",
+    "clip_frame_idx": 20,
+    "clip_time_sec": 0.671,
+    "video_time_sec": 3.331,
+    "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes/01_yinpai.jpg"
+  },
+  {
+    "phase_code": "02_qianhui",
+    "phase_name": "前挥关键帧",
+    "clip_frame_idx": 34,
+    "clip_time_sec": 1.14,
+    "video_time_sec": 3.8,
+    "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes/02_qianhui.jpg"
+  },
+  {
+    "phase_code": "03_chuqiu",
+    "phase_name": "触球关键帧",
+    "clip_frame_idx": 40,
+    "clip_time_sec": 1.341,
+    "video_time_sec": 4.001,
+    "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes/03_chuqiu.jpg"
+  },
+  {
+    "phase_code": "04_suihui",
+    "phase_name": "随挥关键帧",
+    "clip_frame_idx": 56,
+    "clip_time_sec": 1.878,
+    "video_time_sec": 4.538,
+    "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes/04_suihui.jpg"
+  },
+  {
+    "phase_code": "05_huanyuan",
+    "phase_name": "还原关键帧",
+    "clip_frame_idx": 72,
+    "clip_time_sec": 2.414,
+    "video_time_sec": 5.074,
+    "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes/05_huanyuan.jpg"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "video_path": "/Users/lian/Downloads/1261_1791897908.mp4",
+  "video_duration_sec": 4.1,
+  "analyzed_video_path": "/Users/lian/Downloads/1261_1791897908.mp4",
+  "analyzed_video_duration_sec": 4.1,
+  "sampled_video_path": "",
+  "segmentation_video_path": "/Users/lian/Downloads/1261_1791897908.mp4",
+  "provider": "moonshot",
+  "model": "kimi-k3.1-pro-highspeed",
+  "classification": {
+    "is_tennis_video": true,
+    "reason": "男孩在室内球场挥动网球拍击球，正在进行网球训练。",
+    "raw_response": "{\"is_tennis_video\":true,\"reason\":\"男孩在室内球场挥动网球拍击球，正在进行网球训练。\"}",
+    "provider": "moonshot",
+    "model": "kimi-k3.1-pro-highspeed"
+  },
+  "is_tennis_video": true,
+  "reason": "男孩在室内球场挥动网球拍击球，正在进行网球训练。",
+  "segments": [
+    {
+      "segment_id": 1,
+      "segment_type": "full_action",
+      "start_time_sec": 0.0,
+      "hit_time_sec": 0.9,
+      "end_time_sec": 3.567,
+      "duration_sec": 3.567,
+      "stroke_type": "unknown",
+      "confidence": 0.9,
+      "contact_frame_idx": 27,
+      "motion_peak_time_sec": 1.067,
+      "motion_peak_score": 5.0004,
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/1261_1791897908/tennis_video_agent/clips/shot_01_00.000s_03.567s.mp4"
+    }
+  ],
+  "clips": [
+    {
+      "segment_id": 1,
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/1261_1791897908/tennis_video_agent/clips/shot_01_00.000s_03.567s.mp4"
+    }
+  ],
+  "clips_dir": "/Users/lian/tennis_vitpose/analysis_outputs/1261_1791897908/tennis_video_agent/clips",
+  "raw_segmentation_response": "{\n  \"reason\": \"已通过本地运动峰值检测定位一次完整击球动作\",\n  \"hit_points\": [\n    {\n      \"hit_time_sec\": 0.9,\n      \"stroke_type\": \"unknown\",\n      \"confidence\": 0.9\n    }\n  ]\n}",
+  "segmentation_reason": "已通过本地运动峰值检测定位一次完整击球动作",
+  "summary": {
+    "total_hits": 1,
+    "video_duration_sec": 4.1,
+    "segment_strategy": "local_motion_window",
+    "motion_peak_time_sec": 1.067,
+    "contact_time_sec": 0.9
+  },
+  "elapsed_ms": 7227.7
+}

@@ -1,0 +1,23 @@
+{
+  "provider": "token_plan",
+  "model": "qwen3.8-max",
+  "video_path": "/data/lian/tennis_vitpose/analysis_tasks/3453e77a92014720aa9288a35a6819ce/best_clip.mp4",
+  "video_duration_sec": 2.667,
+  "fps": 30.0,
+  "frame_count": 80,
+  "width": 720,
+  "height": 1280,
+  "contact_time_sec": 0.467,
+  "contact_time_sec_snapped": 0.467,
+  "contact_frame_index_0based": 14,
+  "contact_frame_number_1based": 15,
+  "confidence": 0.9,
+  "reason": "The racket meets the ball at the lowest, most forward point of the swing around 0.4-0.5 seconds, just before the follow-through begins.",
+  "raw_response": "{\n  \"contact_time_sec\": 0.467,\n  \"confidence\": 0.9,\n  \"reason\": \"The racket meets the ball at the lowest, most forward point of the swing around 0.4-0.5 seconds, just before the follow-through begins.\"\n}",
+  "original_video_path": "/data/lian/tennis_vitpose/analysis_tasks/3453e77a92014720aa9288a35a6819ce/best_clip.mp4",
+  "analyzed_video_path": "/data/lian/tennis_vitpose/analysis_tasks/3453e77a92014720aa9288a35a6819ce/best_clip.mp4",
+  "clip_offset_sec": 0.0,
+  "absolute_contact_time_sec": 0.467,
+  "absolute_contact_frame_index_0based": 14,
+  "absolute_contact_frame_number_1based": 15
+}

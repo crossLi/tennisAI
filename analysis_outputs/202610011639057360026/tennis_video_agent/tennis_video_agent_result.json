@@ -1,0 +1,162 @@
+{
+  "video_path": "/Users/lian/Downloads/202610011639057360026.mp4",
+  "video_duration_sec": 15.827,
+  "analyzed_video_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/202610011639057360026_sampled_first_5s.mp4",
+  "analyzed_video_duration_sec": 5.03,
+  "sampled_video_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/202610011639057360026_sampled_first_5s.mp4",
+  "segmentation_video_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/202610011639057360026_sampled_first_5s.mp4",
+  "provider": "moonshot",
+  "model": "kimi-k3.1-pro-highspeed",
+  "classification": {
+    "is_tennis_video": true,
+    "stroke_style": "forehand",
+    "stroke_style_label": "正手",
+    "reason": "女子在室内球场连续挥拍击打网球，主要为正手击球。",
+    "raw_response": "{\"is_tennis_video\":true,\"stroke_style\":\"forehand\",\"reason\":\"女子在室内球场连续挥拍击打网球，主要为正手击球。\"}",
+    "provider": "moonshot",
+    "model": "kimi-k3.1-pro-highspeed"
+  },
+  "is_tennis_video": true,
+  "stroke_style": "forehand",
+  "stroke_style_label": "正手",
+  "reason": "女子在室内球场连续挥拍击打网球，主要为正手击球。",
+  "segments": [
+    {
+      "segment_id": 1,
+      "segment_type": "full_action",
+      "start_time_sec": 2.555,
+      "hit_time_sec": 3.89,
+      "end_time_sec": 5.03,
+      "duration_sec": 2.475,
+      "stroke_type": "unknown",
+      "confidence": 0.9,
+      "contact_frame_idx": 116,
+      "motion_peak_time_sec": 3.755,
+      "motion_peak_score": 3.1546,
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/clips/shot_01_02.555s_05.030s.mp4",
+      "keyframes": [
+        {
+          "phase_code": "01_yinpai",
+          "phase_name": "引拍关键帧",
+          "timestamp_sec": 0.502,
+          "confidence": 0.92,
+          "source": "llm",
+          "frame_idx": 15,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/01_yinpai.jpg"
+        },
+        {
+          "phase_code": "02_qianhui",
+          "phase_name": "前挥关键帧",
+          "timestamp_sec": 1.039,
+          "confidence": 0.88,
+          "source": "llm",
+          "frame_idx": 31,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/02_qianhui.jpg"
+        },
+        {
+          "phase_code": "03_chuqiu",
+          "phase_name": "触球关键帧",
+          "timestamp_sec": 1.335,
+          "confidence": 0.95,
+          "source": "llm",
+          "frame_idx": 40,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/03_chuqiu.jpg"
+        },
+        {
+          "phase_code": "04_suihui",
+          "phase_name": "随挥关键帧",
+          "timestamp_sec": 1.542,
+          "confidence": 0.93,
+          "source": "llm",
+          "frame_idx": 46,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/04_suihui.jpg"
+        },
+        {
+          "phase_code": "05_huanyuan",
+          "phase_name": "还原关键帧",
+          "timestamp_sec": 2.045,
+          "confidence": 0.87,
+          "source": "llm",
+          "frame_idx": 61,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/05_huanyuan.jpg"
+        }
+      ],
+      "keyframes_dir": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01",
+      "raw_keyframe_response": "{\n  \"reason\": \"按动作顺序抽取五帧，触球帧定位在参考时刻1.335秒。\",\n  \"keyframes\": [\n    {\n      \"phase_code\": \"01_yinpai\",\n      \"phase_name\": \"引拍关键帧\",\n      \"timestamp_sec\": 0.502,\n      \"confidence\": 0.92\n    },\n    {\n      \"phase_code\": \"02_qianhui\",\n      \"phase_name\": \"前挥关键帧\",\n      \"timestamp_sec\": 1.039,\n      \"confidence\": 0.88\n    },\n    {\n      \"phase_code\": \"03_chuqiu\",\n      \"phase_name\": \"触球关键帧\",\n      \"timestamp_sec\": 1.335,\n      \"confidence\": 0.95\n    },\n    {\n      \"phase_code\": \"04_suihui\",\n      \"phase_name\": \"随挥关键帧\",\n      \"timestamp_sec\": 1.542,\n      \"confidence\": 0.93\n    },\n    {\n      \"phase_code\": \"05_huanyuan\",\n      \"phase_name\": \"还原关键帧\",\n      \"timestamp_sec\": 2.045,\n      \"confidence\": 0.87\n    }\n  ]\n}"
+    }
+  ],
+  "clips": [
+    {
+      "segment_id": 1,
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/clips/shot_01_02.555s_05.030s.mp4"
+    }
+  ],
+  "clips_dir": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/clips",
+  "raw_segmentation_response": "{\n  \"reason\": \"已通过本地运动峰值检测定位一次完整击球动作\",\n  \"hit_points\": [\n    {\n      \"hit_time_sec\": 3.89,\n      \"stroke_type\": \"unknown\",\n      \"confidence\": 0.9\n    }\n  ]\n}",
+  "llm_keyframes": [
+    {
+      "output_dir": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01",
+      "reason": "按动作顺序抽取五帧，触球帧定位在参考时刻1.335秒。",
+      "keyframes": [
+        {
+          "phase_code": "01_yinpai",
+          "phase_name": "引拍关键帧",
+          "timestamp_sec": 0.502,
+          "confidence": 0.92,
+          "source": "llm",
+          "frame_idx": 15,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/01_yinpai.jpg"
+        },
+        {
+          "phase_code": "02_qianhui",
+          "phase_name": "前挥关键帧",
+          "timestamp_sec": 1.039,
+          "confidence": 0.88,
+          "source": "llm",
+          "frame_idx": 31,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/02_qianhui.jpg"
+        },
+        {
+          "phase_code": "03_chuqiu",
+          "phase_name": "触球关键帧",
+          "timestamp_sec": 1.335,
+          "confidence": 0.95,
+          "source": "llm",
+          "frame_idx": 40,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/03_chuqiu.jpg"
+        },
+        {
+          "phase_code": "04_suihui",
+          "phase_name": "随挥关键帧",
+          "timestamp_sec": 1.542,
+          "confidence": 0.93,
+          "source": "llm",
+          "frame_idx": 46,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/04_suihui.jpg"
+        },
+        {
+          "phase_code": "05_huanyuan",
+          "phase_name": "还原关键帧",
+          "timestamp_sec": 2.045,
+          "confidence": 0.87,
+          "source": "llm",
+          "frame_idx": 61,
+          "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes/segment_01/05_huanyuan.jpg"
+        }
+      ],
+      "raw_response": "{\n  \"reason\": \"按动作顺序抽取五帧，触球帧定位在参考时刻1.335秒。\",\n  \"keyframes\": [\n    {\n      \"phase_code\": \"01_yinpai\",\n      \"phase_name\": \"引拍关键帧\",\n      \"timestamp_sec\": 0.502,\n      \"confidence\": 0.92\n    },\n    {\n      \"phase_code\": \"02_qianhui\",\n      \"phase_name\": \"前挥关键帧\",\n      \"timestamp_sec\": 1.039,\n      \"confidence\": 0.88\n    },\n    {\n      \"phase_code\": \"03_chuqiu\",\n      \"phase_name\": \"触球关键帧\",\n      \"timestamp_sec\": 1.335,\n      \"confidence\": 0.95\n    },\n    {\n      \"phase_code\": \"04_suihui\",\n      \"phase_name\": \"随挥关键帧\",\n      \"timestamp_sec\": 1.542,\n      \"confidence\": 0.93\n    },\n    {\n      \"phase_code\": \"05_huanyuan\",\n      \"phase_name\": \"还原关键帧\",\n      \"timestamp_sec\": 2.045,\n      \"confidence\": 0.87\n    }\n  ]\n}",
+      "segment_id": 1,
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/clips/shot_01_02.555s_05.030s.mp4"
+    }
+  ],
+  "llm_keyframes_dir": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/tennis_video_agent/llm_keyframes",
+  "segmentation_reason": "已通过本地运动峰值检测定位一次完整击球动作",
+  "summary": {
+    "total_hits": 1,
+    "video_duration_sec": 5.03,
+    "segment_strategy": "local_motion_window",
+    "motion_peak_time_sec": 3.755,
+    "contact_time_sec": 3.89
+  },
+  "elapsed_ms": 117548.1
+}

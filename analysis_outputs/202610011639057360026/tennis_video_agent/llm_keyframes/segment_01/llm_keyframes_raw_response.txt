@@ -1,0 +1,35 @@
+{
+  "reason": "按动作顺序抽取五帧，触球帧定位在参考时刻1.335秒。",
+  "keyframes": [
+    {
+      "phase_code": "01_yinpai",
+      "phase_name": "引拍关键帧",
+      "timestamp_sec": 0.502,
+      "confidence": 0.92
+    },
+    {
+      "phase_code": "02_qianhui",
+      "phase_name": "前挥关键帧",
+      "timestamp_sec": 1.039,
+      "confidence": 0.88
+    },
+    {
+      "phase_code": "03_chuqiu",
+      "phase_name": "触球关键帧",
+      "timestamp_sec": 1.335,
+      "confidence": 0.95
+    },
+    {
+      "phase_code": "04_suihui",
+      "phase_name": "随挥关键帧",
+      "timestamp_sec": 1.542,
+      "confidence": 0.93
+    },
+    {
+      "phase_code": "05_huanyuan",
+      "phase_name": "还原关键帧",
+      "timestamp_sec": 2.045,
+      "confidence": 0.87
+    }
+  ]
+}

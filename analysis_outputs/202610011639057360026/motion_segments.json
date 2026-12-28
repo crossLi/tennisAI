@@ -1,0 +1,71 @@
+{
+  "video_path": "/Users/lian/Downloads/202610011639057360026.mp4",
+  "fps": 29.82308340353833,
+  "frame_count": 472,
+  "duration_sec": 15.826666666666668,
+  "sample_step_frames": 5,
+  "sample_fps_approx": 6.0,
+  "motion_threshold": 2.8372988909482957,
+  "segments": [
+    {
+      "rank": 1,
+      "timestamp_sec": 3.856,
+      "frame_idx": 115,
+      "motion_score": 3.0213,
+      "slice_start_sec": 2.656,
+      "slice_end_sec": 5.056,
+      "keyframe_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/keyframes/01_003.86s.jpg",
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/clips/01_002.66s_005.06s.mp4"
+    },
+    {
+      "rank": 2,
+      "timestamp_sec": 5.197,
+      "frame_idx": 155,
+      "motion_score": 3.245,
+      "slice_start_sec": 3.997,
+      "slice_end_sec": 6.397,
+      "keyframe_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/keyframes/02_005.20s.jpg",
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/clips/02_004.00s_006.40s.mp4"
+    },
+    {
+      "rank": 3,
+      "timestamp_sec": 7.042,
+      "frame_idx": 210,
+      "motion_score": 3.1188,
+      "slice_start_sec": 5.842,
+      "slice_end_sec": 8.242,
+      "keyframe_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/keyframes/03_007.04s.jpg",
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/clips/03_005.84s_008.24s.mp4"
+    },
+    {
+      "rank": 4,
+      "timestamp_sec": 10.562,
+      "frame_idx": 315,
+      "motion_score": 3.0666,
+      "slice_start_sec": 9.362,
+      "slice_end_sec": 11.762,
+      "keyframe_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/keyframes/04_010.56s.jpg",
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/clips/04_009.36s_011.76s.mp4"
+    },
+    {
+      "rank": 5,
+      "timestamp_sec": 14.083,
+      "frame_idx": 420,
+      "motion_score": 3.1631,
+      "slice_start_sec": 12.883,
+      "slice_end_sec": 15.283,
+      "keyframe_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/keyframes/05_014.08s.jpg",
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/clips/05_012.88s_015.28s.mp4"
+    },
+    {
+      "rank": 6,
+      "timestamp_sec": 15.257,
+      "frame_idx": 455,
+      "motion_score": 3.3589,
+      "slice_start_sec": 14.057,
+      "slice_end_sec": 15.827,
+      "keyframe_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/keyframes/06_015.26s.jpg",
+      "clip_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/clips/06_014.06s_015.83s.mp4"
+    }
+  ]
+}

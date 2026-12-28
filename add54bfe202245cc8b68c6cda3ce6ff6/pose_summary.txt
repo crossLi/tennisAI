@@ -1,0 +1,1496 @@
+{
+  "source_file": "/app/analysis_tasks/add54bfe202245cc8b68c6cda3ce6ff6/pose_features.txt",
+  "video_summary": {
+    "total_frames": 38,
+    "person_visible_frames": 38,
+    "person_visible_ratio": 1.0,
+    "avg_bbox_area": 57921.85,
+    "avg_torso_length": 108.297,
+    "avg_torso_angle_deg": 96.237,
+    "avg_shoulder_hip_separation_angle_deg": 2.448,
+    "avg_shoulder_rotation_velocity_deg_per_sec": 0.353,
+    "avg_hip_rotation_velocity_deg_per_sec": 0.961,
+    "avg_shoulder_hip_separation_angular_velocity_deg_per_sec": -0.608,
+    "avg_left_elbow_angle_deg": 128.137,
+    "avg_right_elbow_angle_deg": 146.305,
+    "avg_left_knee_angle_deg": 173.46,
+    "avg_right_knee_angle_deg": 171.844,
+    "avg_center_speed": 171.023,
+    "avg_hip_center_speed": 163.918,
+    "avg_left_wrist_speed": 197.104,
+    "avg_right_wrist_speed": 171.452,
+    "avg_left_ankle_speed": 213.09,
+    "avg_right_ankle_speed": 231.854,
+    "avg_stance_width": 70.065,
+    "avg_stance_width_to_hip_width_ratio": 1.549,
+    "avg_head_to_mid_hip_distance_px": 165.567,
+    "avg_left_right_elbow_angle_diff_deg": 22.203,
+    "avg_left_right_knee_angle_diff_deg": 2.91,
+    "stance_type_counts": {
+      "semi_open": 16,
+      "neutral": 4,
+      "narrow": 18
+    }
+  },
+  "visibility_segments": [
+    {
+      "start_frame": 0,
+      "end_frame": 37,
+      "start_time_sec": 0.0,
+      "end_time_sec": 1.2333,
+      "duration_sec": 1.2333
+    }
+  ],
+  "stance_type_distribution": {
+    "semi_open": 16,
+    "neutral": 4,
+    "narrow": 18
+  },
+  "dominant_side": {
+    "dominant_wrist_speed_side": "left",
+    "avg_left_wrist_speed": 197.104,
+    "avg_right_wrist_speed": 171.452
+  },
+  "feature_stats": {
+    "bbox_area": {
+      "mean": 57921.85,
+      "std": 12041.785,
+      "min": {
+        "frame_index": 18,
+        "timestamp_sec": 0.6,
+        "value": 45362.128
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 95228.715
+      }
+    },
+    "torso_length": {
+      "mean": 108.297,
+      "std": 8.07,
+      "min": {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 96.438
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 123.842
+      }
+    },
+    "torso_angle_deg": {
+      "mean": 96.237,
+      "std": 3.188,
+      "min": {
+        "frame_index": 30,
+        "timestamp_sec": 1.0,
+        "value": 90.349
+      },
+      "max": {
+        "frame_index": 0,
+        "timestamp_sec": 0.0,
+        "value": 100.662
+      }
+    },
+    "shoulder_hip_separation_angle_deg": {
+      "mean": 2.448,
+      "std": 1.156,
+      "min": {
+        "frame_index": 32,
+        "timestamp_sec": 1.0667,
+        "value": 0.035
+      },
+      "max": {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 4.081
+      }
+    },
+    "shoulder_rotation_velocity_deg_per_sec": {
+      "mean": 0.353,
+      "std": 41.917,
+      "min": {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": -120.682
+      },
+      "max": {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 79.762
+      }
+    },
+    "hip_rotation_velocity_deg_per_sec": {
+      "mean": 0.961,
+      "std": 35.013,
+      "min": {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": -117.041
+      },
+      "max": {
+        "frame_index": 8,
+        "timestamp_sec": 0.2667,
+        "value": 71.832
+      }
+    },
+    "shoulder_hip_separation_angular_velocity_deg_per_sec": {
+      "mean": -0.608,
+      "std": 16.752,
+      "min": {
+        "frame_index": 26,
+        "timestamp_sec": 0.8667,
+        "value": -41.259
+      },
+      "max": {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 60.182
+      }
+    },
+    "stance_width": {
+      "mean": 70.065,
+      "std": 55.978,
+      "min": {
+        "frame_index": 28,
+        "timestamp_sec": 0.9333,
+        "value": 0.368
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 165.926
+      }
+    },
+    "stance_width_to_hip_width_ratio": {
+      "mean": 1.549,
+      "std": 1.238,
+      "min": {
+        "frame_index": 28,
+        "timestamp_sec": 0.9333,
+        "value": 0.008
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 3.45
+      }
+    },
+    "head_to_mid_hip_distance_px": {
+      "mean": 165.567,
+      "std": 20.037,
+      "min": {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 137.702
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 183.954
+      }
+    },
+    "left_elbow_angle_deg": {
+      "mean": 128.137,
+      "std": 30.037,
+      "min": {
+        "frame_index": 0,
+        "timestamp_sec": 0.0,
+        "value": 19.733
+      },
+      "max": {
+        "frame_index": 18,
+        "timestamp_sec": 0.6,
+        "value": 155.132
+      }
+    },
+    "right_elbow_angle_deg": {
+      "mean": 146.305,
+      "std": 28.889,
+      "min": {
+        "frame_index": 0,
+        "timestamp_sec": 0.0,
+        "value": 62.854
+      },
+      "max": {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 176.337
+      }
+    },
+    "left_knee_angle_deg": {
+      "mean": 173.46,
+      "std": 5.585,
+      "min": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 162.39
+      },
+      "max": {
+        "frame_index": 28,
+        "timestamp_sec": 0.9333,
+        "value": 179.904
+      }
+    },
+    "right_knee_angle_deg": {
+      "mean": 171.844,
+      "std": 6.107,
+      "min": {
+        "frame_index": 18,
+        "timestamp_sec": 0.6,
+        "value": 162.674
+      },
+      "max": {
+        "frame_index": 10,
+        "timestamp_sec": 0.3333,
+        "value": 179.34
+      }
+    },
+    "left_right_elbow_angle_diff_deg": {
+      "mean": 22.203,
+      "std": 13.001,
+      "min": {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": 0.035
+      },
+      "max": {
+        "frame_index": 0,
+        "timestamp_sec": 0.0,
+        "value": 43.12
+      }
+    },
+    "left_right_knee_angle_diff_deg": {
+      "mean": 2.91,
+      "std": 1.995,
+      "min": {
+        "frame_index": 32,
+        "timestamp_sec": 1.0667,
+        "value": 0.261
+      },
+      "max": {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 7.403
+      }
+    },
+    "center_speed": {
+      "mean": 171.023,
+      "std": 215.57,
+      "min": {
+        "frame_index": 9,
+        "timestamp_sec": 0.3,
+        "value": 0.0
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 812.266
+      }
+    },
+    "hip_center_speed": {
+      "mean": 163.918,
+      "std": 206.238,
+      "min": {
+        "frame_index": 7,
+        "timestamp_sec": 0.2333,
+        "value": 0.0
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 847.323
+      }
+    },
+    "left_wrist_speed": {
+      "mean": 197.104,
+      "std": 251.461,
+      "min": {
+        "frame_index": 1,
+        "timestamp_sec": 0.0333,
+        "value": 0.0
+      },
+      "max": {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 1017.142
+      }
+    },
+    "right_wrist_speed": {
+      "mean": 171.452,
+      "std": 203.64,
+      "min": {
+        "frame_index": 1,
+        "timestamp_sec": 0.0333,
+        "value": 0.0
+      },
+      "max": {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 577.894
+      }
+    },
+    "left_ankle_speed": {
+      "mean": 213.09,
+      "std": 259.646,
+      "min": {
+        "frame_index": 1,
+        "timestamp_sec": 0.0333,
+        "value": 0.0
+      },
+      "max": {
+        "frame_index": 10,
+        "timestamp_sec": 0.3333,
+        "value": 733.061
+      }
+    },
+    "right_ankle_speed": {
+      "mean": 231.854,
+      "std": 382.31,
+      "min": {
+        "frame_index": 1,
+        "timestamp_sec": 0.0333,
+        "value": 0.0
+      },
+      "max": {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 1488.687
+      }
+    }
+  },
+  "peak_events": {
+    "left_wrist_speed": [
+      {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 1017.142
+      },
+      {
+        "frame_index": 4,
+        "timestamp_sec": 0.1333,
+        "value": 756.783
+      },
+      {
+        "frame_index": 22,
+        "timestamp_sec": 0.7333,
+        "value": 630.486
+      },
+      {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 607.98
+      },
+      {
+        "frame_index": 32,
+        "timestamp_sec": 1.0667,
+        "value": 452.937
+      }
+    ],
+    "right_wrist_speed": [
+      {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 577.894
+      },
+      {
+        "frame_index": 26,
+        "timestamp_sec": 0.8667,
+        "value": 561.451
+      },
+      {
+        "frame_index": 10,
+        "timestamp_sec": 0.3333,
+        "value": 534.275
+      },
+      {
+        "frame_index": 14,
+        "timestamp_sec": 0.4667,
+        "value": 515.444
+      },
+      {
+        "frame_index": 22,
+        "timestamp_sec": 0.7333,
+        "value": 507.297
+      }
+    ],
+    "shoulder_rotation_velocity_deg_per_sec": [
+      {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": -120.682
+      },
+      {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": -102.923
+      },
+      {
+        "frame_index": 28,
+        "timestamp_sec": 0.9333,
+        "value": -81.953
+      },
+      {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 79.762
+      },
+      {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 70.964
+      }
+    ],
+    "hip_rotation_velocity_deg_per_sec": [
+      {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": -117.041
+      },
+      {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": -80.32
+      },
+      {
+        "frame_index": 8,
+        "timestamp_sec": 0.2667,
+        "value": 71.832
+      },
+      {
+        "frame_index": 10,
+        "timestamp_sec": 0.3333,
+        "value": -68.542
+      },
+      {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 55.098
+      }
+    ],
+    "shoulder_hip_separation_angle_deg": [
+      {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 4.081
+      },
+      {
+        "frame_index": 3,
+        "timestamp_sec": 0.1,
+        "value": 4.081
+      },
+      {
+        "frame_index": 16,
+        "timestamp_sec": 0.5333,
+        "value": 3.581
+      },
+      {
+        "frame_index": 17,
+        "timestamp_sec": 0.5667,
+        "value": 3.581
+      },
+      {
+        "frame_index": 0,
+        "timestamp_sec": 0.0,
+        "value": 3.551
+      }
+    ],
+    "shoulder_hip_separation_angular_velocity_deg_per_sec": [
+      {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 60.182
+      },
+      {
+        "frame_index": 26,
+        "timestamp_sec": 0.8667,
+        "value": -41.259
+      },
+      {
+        "frame_index": 28,
+        "timestamp_sec": 0.9333,
+        "value": -41.255
+      },
+      {
+        "frame_index": 4,
+        "timestamp_sec": 0.1333,
+        "value": -31.865
+      },
+      {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 22.84
+      }
+    ],
+    "center_speed": [
+      {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 812.266
+      },
+      {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 596.054
+      },
+      {
+        "frame_index": 20,
+        "timestamp_sec": 0.6667,
+        "value": 579.127
+      },
+      {
+        "frame_index": 12,
+        "timestamp_sec": 0.4,
+        "value": 495.305
+      },
+      {
+        "frame_index": 14,
+        "timestamp_sec": 0.4667,
+        "value": 453.053
+      }
+    ],
+    "hip_center_speed": [
+      {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 847.323
+      },
+      {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 604.916
+      },
+      {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 445.945
+      },
+      {
+        "frame_index": 32,
+        "timestamp_sec": 1.0667,
+        "value": 408.776
+      },
+      {
+        "frame_index": 20,
+        "timestamp_sec": 0.6667,
+        "value": 408.308
+      }
+    ]
+  },
+  "peak_windows": {
+    "left_wrist_speed": [
+      {
+        "peak_frame_index": 2,
+        "peak_timestamp_sec": 0.0667,
+        "peak_value": 1017.142,
+        "window": [
+          {
+            "frame_index": 0,
+            "timestamp_sec": 0.0,
+            "person_present": true,
+            "value": null
+          },
+          {
+            "frame_index": 1,
+            "timestamp_sec": 0.0333,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 2,
+            "timestamp_sec": 0.0667,
+            "person_present": true,
+            "value": 1017.142
+          },
+          {
+            "frame_index": 3,
+            "timestamp_sec": 0.1,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 4,
+            "timestamp_sec": 0.1333,
+            "person_present": true,
+            "value": 756.783
+          },
+          {
+            "frame_index": 5,
+            "timestamp_sec": 0.1667,
+            "person_present": true,
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 22,
+        "peak_timestamp_sec": 0.7333,
+        "peak_value": 630.486,
+        "window": [
+          {
+            "frame_index": 19,
+            "timestamp_sec": 0.6333,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 20,
+            "timestamp_sec": 0.6667,
+            "person_present": true,
+            "value": 423.055
+          },
+          {
+            "frame_index": 21,
+            "timestamp_sec": 0.7,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 22,
+            "timestamp_sec": 0.7333,
+            "person_present": true,
+            "value": 630.486
+          },
+          {
+            "frame_index": 23,
+            "timestamp_sec": 0.7667,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 24,
+            "timestamp_sec": 0.8,
+            "person_present": true,
+            "value": 274.008
+          },
+          {
+            "frame_index": 25,
+            "timestamp_sec": 0.8333,
+            "person_present": true,
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 6,
+        "peak_timestamp_sec": 0.2,
+        "peak_value": 607.98,
+        "window": [
+          {
+            "frame_index": 3,
+            "timestamp_sec": 0.1,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 4,
+            "timestamp_sec": 0.1333,
+            "person_present": true,
+            "value": 756.783
+          },
+          {
+            "frame_index": 5,
+            "timestamp_sec": 0.1667,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 6,
+            "timestamp_sec": 0.2,
+            "person_present": true,
+            "value": 607.98
+          },
+          {
+            "frame_index": 7,
+            "timestamp_sec": 0.2333,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 8,
+            "timestamp_sec": 0.2667,
+            "person_present": true,
+            "value": 190.477
+          },
+          {
+            "frame_index": 9,
+            "timestamp_sec": 0.3,
+            "person_present": true,
+            "value": 0.0
+          }
+        ]
+      }
+    ],
+    "right_wrist_speed": [
+      {
+        "peak_frame_index": 34,
+        "peak_timestamp_sec": 1.1333,
+        "peak_value": 577.894,
+        "window": [
+          {
+            "frame_index": 31,
+            "timestamp_sec": 1.0333,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 32,
+            "timestamp_sec": 1.0667,
+            "person_present": true,
+            "value": 147.297
+          },
+          {
+            "frame_index": 33,
+            "timestamp_sec": 1.1,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 34,
+            "timestamp_sec": 1.1333,
+            "person_present": true,
+            "value": 577.894
+          },
+          {
+            "frame_index": 35,
+            "timestamp_sec": 1.1667,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 36,
+            "timestamp_sec": 1.2,
+            "person_present": true,
+            "value": 340.365
+          },
+          {
+            "frame_index": 37,
+            "timestamp_sec": 1.2333,
+            "person_present": true,
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 26,
+        "peak_timestamp_sec": 0.8667,
+        "peak_value": 561.451,
+        "window": [
+          {
+            "frame_index": 23,
+            "timestamp_sec": 0.7667,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 24,
+            "timestamp_sec": 0.8,
+            "person_present": true,
+            "value": 394.064
+          },
+          {
+            "frame_index": 25,
+            "timestamp_sec": 0.8333,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 26,
+            "timestamp_sec": 0.8667,
+            "person_present": true,
+            "value": 561.451
+          },
+          {
+            "frame_index": 27,
+            "timestamp_sec": 0.9,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 28,
+            "timestamp_sec": 0.9333,
+            "person_present": true,
+            "value": 413.733
+          },
+          {
+            "frame_index": 29,
+            "timestamp_sec": 0.9667,
+            "person_present": true,
+            "value": 0.0
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 10,
+        "peak_timestamp_sec": 0.3333,
+        "peak_value": 534.275,
+        "window": [
+          {
+            "frame_index": 7,
+            "timestamp_sec": 0.2333,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 8,
+            "timestamp_sec": 0.2667,
+            "person_present": true,
+            "value": 235.276
+          },
+          {
+            "frame_index": 9,
+            "timestamp_sec": 0.3,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 10,
+            "timestamp_sec": 0.3333,
+            "person_present": true,
+            "value": 534.275
+          },
+          {
+            "frame_index": 11,
+            "timestamp_sec": 0.3667,
+            "person_present": true,
+            "value": 0.0
+          },
+          {
+            "frame_index": 12,
+            "timestamp_sec": 0.4,
+            "person_present": true,
+            "value": 333.976
+          },
+          {
+            "frame_index": 13,
+            "timestamp_sec": 0.4333,
+            "person_present": true,
+            "value": 0.0
+          }
+        ]
+      }
+    ],
+    "shoulder_hip_separation_angle_deg": [
+      {
+        "peak_frame_index": 2,
+        "peak_timestamp_sec": 0.0667,
+        "peak_value": 4.081,
+        "window": [
+          {
+            "frame_index": 0,
+            "timestamp_sec": 0.0,
+            "person_present": true,
+            "value": 3.551
+          },
+          {
+            "frame_index": 1,
+            "timestamp_sec": 0.0333,
+            "person_present": true,
+            "value": 3.551
+          },
+          {
+            "frame_index": 2,
+            "timestamp_sec": 0.0667,
+            "person_present": true,
+            "value": 4.081
+          },
+          {
+            "frame_index": 3,
+            "timestamp_sec": 0.1,
+            "person_present": true,
+            "value": 4.081
+          },
+          {
+            "frame_index": 4,
+            "timestamp_sec": 0.1333,
+            "person_present": true,
+            "value": 3.02
+          },
+          {
+            "frame_index": 5,
+            "timestamp_sec": 0.1667,
+            "person_present": true,
+            "value": 3.02
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 16,
+        "peak_timestamp_sec": 0.5333,
+        "peak_value": 3.581,
+        "window": [
+          {
+            "frame_index": 13,
+            "timestamp_sec": 0.4333,
+            "person_present": true,
+            "value": 3.01
+          },
+          {
+            "frame_index": 14,
+            "timestamp_sec": 0.4667,
+            "person_present": true,
+            "value": 2.997
+          },
+          {
+            "frame_index": 15,
+            "timestamp_sec": 0.5,
+            "person_present": true,
+            "value": 2.997
+          },
+          {
+            "frame_index": 16,
+            "timestamp_sec": 0.5333,
+            "person_present": true,
+            "value": 3.581
+          },
+          {
+            "frame_index": 17,
+            "timestamp_sec": 0.5667,
+            "person_present": true,
+            "value": 3.581
+          },
+          {
+            "frame_index": 18,
+            "timestamp_sec": 0.6,
+            "person_present": true,
+            "value": 3.502
+          },
+          {
+            "frame_index": 19,
+            "timestamp_sec": 0.6333,
+            "person_present": true,
+            "value": 3.502
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 20,
+        "peak_timestamp_sec": 0.6667,
+        "peak_value": 3.303,
+        "window": [
+          {
+            "frame_index": 17,
+            "timestamp_sec": 0.5667,
+            "person_present": true,
+            "value": 3.581
+          },
+          {
+            "frame_index": 18,
+            "timestamp_sec": 0.6,
+            "person_present": true,
+            "value": 3.502
+          },
+          {
+            "frame_index": 19,
+            "timestamp_sec": 0.6333,
+            "person_present": true,
+            "value": 3.502
+          },
+          {
+            "frame_index": 20,
+            "timestamp_sec": 0.6667,
+            "person_present": true,
+            "value": 3.303
+          },
+          {
+            "frame_index": 21,
+            "timestamp_sec": 0.7,
+            "person_present": true,
+            "value": 3.303
+          },
+          {
+            "frame_index": 22,
+            "timestamp_sec": 0.7333,
+            "person_present": true,
+            "value": 3.019
+          },
+          {
+            "frame_index": 23,
+            "timestamp_sec": 0.7667,
+            "person_present": true,
+            "value": 3.019
+          }
+        ]
+      }
+    ],
+    "shoulder_rotation_velocity_deg_per_sec": [
+      {
+        "peak_frame_index": 24,
+        "peak_timestamp_sec": 0.8,
+        "peak_value": -120.682,
+        "window": [
+          {
+            "frame_index": 21,
+            "timestamp_sec": 0.7,
+            "person_present": true,
+            "value": 0.005
+          },
+          {
+            "frame_index": 22,
+            "timestamp_sec": 0.7333,
+            "person_present": true,
+            "value": -51.696
+          },
+          {
+            "frame_index": 23,
+            "timestamp_sec": 0.7667,
+            "person_present": true,
+            "value": -0.014
+          },
+          {
+            "frame_index": 24,
+            "timestamp_sec": 0.8,
+            "person_present": true,
+            "value": -120.682
+          },
+          {
+            "frame_index": 25,
+            "timestamp_sec": 0.8333,
+            "person_present": true,
+            "value": 0.009
+          },
+          {
+            "frame_index": 26,
+            "timestamp_sec": 0.8667,
+            "person_present": true,
+            "value": -17.645
+          },
+          {
+            "frame_index": 27,
+            "timestamp_sec": 0.9,
+            "person_present": true,
+            "value": -0.01
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 6,
+        "peak_timestamp_sec": 0.2,
+        "peak_value": -102.923,
+        "window": [
+          {
+            "frame_index": 3,
+            "timestamp_sec": 0.1,
+            "person_present": true,
+            "value": 0.006
+          },
+          {
+            "frame_index": 4,
+            "timestamp_sec": 0.1333,
+            "person_present": true,
+            "value": -7.024
+          },
+          {
+            "frame_index": 5,
+            "timestamp_sec": 0.1667,
+            "person_present": true,
+            "value": 0.003
+          },
+          {
+            "frame_index": 6,
+            "timestamp_sec": 0.2,
+            "person_present": true,
+            "value": -102.923
+          },
+          {
+            "frame_index": 7,
+            "timestamp_sec": 0.2333,
+            "person_present": true,
+            "value": -0.011
+          },
+          {
+            "frame_index": 8,
+            "timestamp_sec": 0.2667,
+            "person_present": true,
+            "value": 65.201
+          },
+          {
+            "frame_index": 9,
+            "timestamp_sec": 0.3,
+            "person_present": true,
+            "value": -0.009
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 28,
+        "peak_timestamp_sec": 0.9333,
+        "peak_value": -81.953,
+        "window": [
+          {
+            "frame_index": 25,
+            "timestamp_sec": 0.8333,
+            "person_present": true,
+            "value": 0.009
+          },
+          {
+            "frame_index": 26,
+            "timestamp_sec": 0.8667,
+            "person_present": true,
+            "value": -17.645
+          },
+          {
+            "frame_index": 27,
+            "timestamp_sec": 0.9,
+            "person_present": true,
+            "value": -0.01
+          },
+          {
+            "frame_index": 28,
+            "timestamp_sec": 0.9333,
+            "person_present": true,
+            "value": -81.953
+          },
+          {
+            "frame_index": 29,
+            "timestamp_sec": 0.9667,
+            "person_present": true,
+            "value": -0.001
+          },
+          {
+            "frame_index": 30,
+            "timestamp_sec": 1.0,
+            "person_present": true,
+            "value": 37.324
+          },
+          {
+            "frame_index": 31,
+            "timestamp_sec": 1.0333,
+            "person_present": true,
+            "value": -0.003
+          }
+        ]
+      }
+    ],
+    "hip_rotation_velocity_deg_per_sec": [
+      {
+        "peak_frame_index": 24,
+        "peak_timestamp_sec": 0.8,
+        "peak_value": -117.041,
+        "window": [
+          {
+            "frame_index": 21,
+            "timestamp_sec": 0.7,
+            "person_present": true,
+            "value": -0.002
+          },
+          {
+            "frame_index": 22,
+            "timestamp_sec": 0.7333,
+            "person_present": true,
+            "value": -43.154
+          },
+          {
+            "frame_index": 23,
+            "timestamp_sec": 0.7667,
+            "person_present": true,
+            "value": -0.001
+          },
+          {
+            "frame_index": 24,
+            "timestamp_sec": 0.8,
+            "person_present": true,
+            "value": -117.041
+          },
+          {
+            "frame_index": 25,
+            "timestamp_sec": 0.8333,
+            "person_present": true,
+            "value": -0.014
+          },
+          {
+            "frame_index": 26,
+            "timestamp_sec": 0.8667,
+            "person_present": true,
+            "value": 23.585
+          },
+          {
+            "frame_index": 27,
+            "timestamp_sec": 0.9,
+            "person_present": true,
+            "value": -0.008
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 6,
+        "peak_timestamp_sec": 0.2,
+        "peak_value": -80.32,
+        "window": [
+          {
+            "frame_index": 3,
+            "timestamp_sec": 0.1,
+            "person_present": true,
+            "value": 0.008
+          },
+          {
+            "frame_index": 4,
+            "timestamp_sec": 0.1333,
+            "person_present": true,
+            "value": 24.841
+          },
+          {
+            "frame_index": 5,
+            "timestamp_sec": 0.1667,
+            "person_present": true,
+            "value": 0.006
+          },
+          {
+            "frame_index": 6,
+            "timestamp_sec": 0.2,
+            "person_present": true,
+            "value": -80.32
+          },
+          {
+            "frame_index": 7,
+            "timestamp_sec": 0.2333,
+            "person_present": true,
+            "value": 0.011
+          },
+          {
+            "frame_index": 8,
+            "timestamp_sec": 0.2667,
+            "person_present": true,
+            "value": 71.832
+          },
+          {
+            "frame_index": 9,
+            "timestamp_sec": 0.3,
+            "person_present": true,
+            "value": 0.005
+          }
+        ]
+      },
+      {
+        "peak_frame_index": 10,
+        "peak_timestamp_sec": 0.3333,
+        "peak_value": -68.542,
+        "window": [
+          {
+            "frame_index": 7,
+            "timestamp_sec": 0.2333,
+            "person_present": true,
+            "value": 0.011
+          },
+          {
+            "frame_index": 8,
+            "timestamp_sec": 0.2667,
+            "person_present": true,
+            "value": 71.832
+          },
+          {
+            "frame_index": 9,
+            "timestamp_sec": 0.3,
+            "person_present": true,
+            "value": 0.005
+          },
+          {
+            "frame_index": 10,
+            "timestamp_sec": 0.3333,
+            "person_present": true,
+            "value": -68.542
+          },
+          {
+            "frame_index": 11,
+            "timestamp_sec": 0.3667,
+            "person_present": true,
+            "value": -0.014
+          },
+          {
+            "frame_index": 12,
+            "timestamp_sec": 0.4,
+            "person_present": true,
+            "value": 48.689
+          },
+          {
+            "frame_index": 13,
+            "timestamp_sec": 0.4333,
+            "person_present": true,
+            "value": 0.011
+          }
+        ]
+      }
+    ]
+  },
+  "coordination_metrics": {
+    "key_frames": {
+      "hip_rotation_velocity_peak": {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": -117.041
+      },
+      "shoulder_rotation_velocity_peak": {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": -120.682
+      },
+      "shoulder_hip_separation_peak": {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 4.081
+      },
+      "shoulder_hip_separation_velocity_peak": {
+        "frame_index": 34,
+        "timestamp_sec": 1.1333,
+        "value": 60.182
+      },
+      "dominant_wrist_speed_peak": {
+        "frame_index": 2,
+        "timestamp_sec": 0.0667,
+        "value": 1017.142
+      },
+      "center_speed_peak": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 812.266
+      }
+    },
+    "time_deltas_sec": {
+      "hip_to_shoulder_rotation_peak": 0.0,
+      "shoulder_rotation_to_wrist_speed_peak": -0.7333,
+      "separation_peak_to_wrist_speed_peak": 0.0,
+      "separation_velocity_peak_to_wrist_speed_peak": -1.0666,
+      "hip_rotation_peak_to_center_speed_peak": 0.4
+    }
+  },
+  "head_stability_summary": {
+    "nose_offset_x_from_mid_hip_px": {
+      "mean": 5.929,
+      "std": 13.589,
+      "range": 30.295
+    },
+    "nose_offset_y_from_mid_hip_px": {
+      "mean": -164.771,
+      "std": 21.087,
+      "range": 48.539
+    },
+    "head_to_mid_hip_distance_px": {
+      "mean": 165.567,
+      "std": 20.037,
+      "range": 46.252
+    }
+  },
+  "symmetry_summary": {
+    "left_right_elbow_angle_diff_deg": {
+      "mean": 22.203,
+      "std": 13.001,
+      "min": {
+        "frame_index": 24,
+        "timestamp_sec": 0.8,
+        "value": 0.035
+      },
+      "max": {
+        "frame_index": 0,
+        "timestamp_sec": 0.0,
+        "value": 43.12
+      }
+    },
+    "left_right_knee_angle_diff_deg": {
+      "mean": 2.91,
+      "std": 1.995,
+      "min": {
+        "frame_index": 32,
+        "timestamp_sec": 1.0667,
+        "value": 0.261
+      },
+      "max": {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 7.403
+      }
+    },
+    "left_right_arm_length_diff_px": {
+      "mean": 5.066,
+      "std": 4.583,
+      "min": {
+        "frame_index": 18,
+        "timestamp_sec": 0.6,
+        "value": 1.005
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 18.33
+      }
+    },
+    "left_right_leg_length_diff_px": {
+      "mean": 3.685,
+      "std": 2.985,
+      "min": {
+        "frame_index": 12,
+        "timestamp_sec": 0.4,
+        "value": 0.241
+      },
+      "max": {
+        "frame_index": 6,
+        "timestamp_sec": 0.2,
+        "value": 11.426
+      }
+    },
+    "wrist_height_diff_px": {
+      "mean": 5.33,
+      "std": 5.162,
+      "min": {
+        "frame_index": 30,
+        "timestamp_sec": 1.0,
+        "value": 0.406
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 24.289
+      }
+    },
+    "ankle_height_diff_px": {
+      "mean": 3.307,
+      "std": 2.006,
+      "min": {
+        "frame_index": 28,
+        "timestamp_sec": 0.9333,
+        "value": 0.35
+      },
+      "max": {
+        "frame_index": 36,
+        "timestamp_sec": 1.2,
+        "value": 7.625
+      }
+    }
+  },
+  "action_phase_segments": [
+    {
+      "phase": "准备/蓄力",
+      "start_frame": 0,
+      "end_frame": 2,
+      "start_time_sec": 0.0,
+      "end_time_sec": 0.0667,
+      "duration_sec": 0.0667
+    },
+    {
+      "phase": "收拍",
+      "start_frame": 2,
+      "end_frame": 7,
+      "start_time_sec": 0.0667,
+      "end_time_sec": 0.2333,
+      "duration_sec": 0.1666
+    },
+    {
+      "phase": "回位",
+      "start_frame": 7,
+      "end_frame": 37,
+      "start_time_sec": 0.2333,
+      "end_time_sec": 1.2333,
+      "duration_sec": 1.0
+    }
+  ],
+  "unavailable_without_extra_detectors": [
+    "racket_head_speed",
+    "racket_trajectory",
+    "ball_contact_height",
+    "ball_contact_position_relative_to_body",
+    "racket_body_coordination",
+    "incoming_ball_height_and_timing"
+  ],
+  "llm_brief": "视频人体姿态摘要（适合直接提供给大模型分析）\n- 源文件: /app/analysis_tasks/add54bfe202245cc8b68c6cda3ce6ff6/pose_sequence.txt\n- 视频参数: fps=30.0, 分辨率=1080x1920\n- 总帧数: 38, 有人帧数: 38, 可见比例: 1.0\n- 可见片段数: 1\n- 握拍侧/主导侧启发式: left\n- 站位类型分布(启发式): {'semi_open': 16, 'neutral': 4, 'narrow': 18}\n- 最长连续可见片段: frame 0 到 37，时间 0.0s 到 1.2333s，持续 1.2333s\n- 肩髋分离角: 平均 2.448, 标准差 1.156, 最小 0.035@frame 32, 最大 4.081@frame 2\n- 肩部旋转速度: 平均 0.353, 标准差 41.917, 最小 -120.682@frame 24, 最大 79.762@frame 34\n- 髋部旋转速度: 平均 0.961, 标准差 35.013, 最小 -117.041@frame 24, 最大 71.832@frame 8\n- 肩髋分离角速度: 平均 -0.608, 标准差 16.752, 最小 -41.259@frame 26, 最大 60.182@frame 34\n- 站位宽度: 平均 70.065, 标准差 55.978, 最小 0.368@frame 28, 最大 165.926@frame 36\n- 左肘角: 平均 128.137, 标准差 30.037, 最小 19.733@frame 0, 最大 155.132@frame 18\n- 右肘角: 平均 146.305, 标准差 28.889, 最小 62.854@frame 0, 最大 176.337@frame 6\n- 左膝角: 平均 173.46, 标准差 5.585, 最小 162.39@frame 36, 最大 179.904@frame 28\n- 右膝角: 平均 171.844, 标准差 6.107, 最小 162.674@frame 18, 最大 179.34@frame 10\n- 人体中心速度: 平均 171.023, 标准差 215.57, 最小 0.0@frame 9, 最大 812.266@frame 36\n- 左手腕速度: 平均 197.104, 标准差 251.461, 最小 0.0@frame 1, 最大 1017.142@frame 2\n- 右手腕速度: 平均 171.452, 标准差 203.64, 最小 0.0@frame 1, 最大 577.894@frame 34\n- 左手腕关键峰值窗口: frame 2 (0.0667s) 峰值 1017.142\n- 右手腕关键峰值窗口: frame 34 (1.1333s) 峰值 577.894\n- 肩髋分离角关键峰值窗口: frame 2 (0.0667s) 峰值 4.081\n- 动力链时序: 髋旋转峰到肩旋转峰时间差 0.0s，肩旋转峰到主导手腕速度峰时间差 -0.7333s\n- 动作阶段分段:\n  准备/蓄力: frame 0 到 2 (0.0s - 0.0667s)\n  收拍: frame 2 到 7 (0.0667s - 0.2333s)\n  回位: frame 7 到 37 (0.2333s - 1.2333s)\n\n建议给大模型的分析方向：\n1. 先用肩髋分离角、肩/髋旋转速度和主导手腕速度峰值判断蓄力顺序与发力链是否顺畅。\n2. 再结合动作阶段分段，分析准备、加速挥拍、收拍、回位是否节奏清晰。\n3. 结合站位宽度、膝角和中心速度判断下肢参与度、重心转移和制动能力。\n4. 结合头部稳定性与左右对称性，观察是否存在头部晃动、偏侧代偿或上肢过度主导。\n5. 本摘要仅基于人体关键点，球拍/球相关特征仍需额外检测器支持。"
+}

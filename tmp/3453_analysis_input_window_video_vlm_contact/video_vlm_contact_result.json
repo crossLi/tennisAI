@@ -1,0 +1,23 @@
+{
+  "provider": "token_plan",
+  "model": "qwen3.8-max",
+  "video_path": "/tmp/video_vlm_contact_7ures25v/analysis_input_clip.mp4",
+  "video_duration_sec": 2.667,
+  "fps": 30.0,
+  "frame_count": 80,
+  "width": 720,
+  "height": 1280,
+  "contact_time_sec": 0.167,
+  "contact_time_sec_snapped": 0.167,
+  "contact_frame_index_0based": 5,
+  "contact_frame_number_1based": 6,
+  "confidence": 0.9,
+  "reason": "The racket meets the ball at the lowest forward point of the swing right at the beginning of the clip, before transitioning into the follow-through.",
+  "raw_response": "```json\n{\n  \"contact_time_sec\": 0.167,\n  \"confidence\": 0.9,\n  \"reason\": \"The racket meets the ball at the lowest forward point of the swing right at the beginning of the clip, before transitioning into the follow-through.\"\n}\n```",
+  "original_video_path": "/data/lian/tennis_vitpose/analysis_tasks/3453e77a92014720aa9288a35a6819ce/analysis_input.mp4",
+  "analyzed_video_path": "/tmp/video_vlm_contact_7ures25v/analysis_input_clip.mp4",
+  "clip_offset_sec": 0.267,
+  "absolute_contact_time_sec": 0.433,
+  "absolute_contact_frame_index_0based": 13,
+  "absolute_contact_frame_number_1based": 14
+}

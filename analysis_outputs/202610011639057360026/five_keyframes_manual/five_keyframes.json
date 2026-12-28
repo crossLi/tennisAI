@@ -1,0 +1,59 @@
+{
+  "video_path": "/Users/lian/Downloads/202610011639057360026.mp4",
+  "fps": 29.823,
+  "frame_count": 472,
+  "duration_sec": 15.827,
+  "clip_start_sec": 2.656,
+  "clip_end_sec": 5.056,
+  "motion_peak": null,
+  "contact_frame_idx": 116,
+  "contact_time_sec": 3.89,
+  "sheet_path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_manual/five_keyframes_sheet.jpg",
+  "phases": [
+    {
+      "phase_code": "01_yinpai",
+      "phase_name": "引拍关键帧",
+      "frame_idx": 96,
+      "video_time_sec": 3.219,
+      "offset_from_contact_sec": -0.671,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_manual/01_yinpai.jpg",
+      "contact_time_sec": 3.89
+    },
+    {
+      "phase_code": "02_qianhui",
+      "phase_name": "前挥关键帧",
+      "frame_idx": 110,
+      "video_time_sec": 3.688,
+      "offset_from_contact_sec": -0.201,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_manual/02_qianhui.jpg",
+      "contact_time_sec": 3.89
+    },
+    {
+      "phase_code": "03_chuqiu",
+      "phase_name": "触球关键帧",
+      "frame_idx": 116,
+      "video_time_sec": 3.89,
+      "offset_from_contact_sec": 0.0,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_manual/03_chuqiu.jpg",
+      "contact_time_sec": 3.89
+    },
+    {
+      "phase_code": "04_suihui",
+      "phase_name": "随挥关键帧",
+      "frame_idx": 132,
+      "video_time_sec": 4.426,
+      "offset_from_contact_sec": 0.536,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_manual/04_suihui.jpg",
+      "contact_time_sec": 3.89
+    },
+    {
+      "phase_code": "05_huanyuan",
+      "phase_name": "还原关键帧",
+      "frame_idx": 148,
+      "video_time_sec": 4.963,
+      "offset_from_contact_sec": 1.073,
+      "path": "/Users/lian/tennis_vitpose/analysis_outputs/202610011639057360026/five_keyframes_manual/05_huanyuan.jpg",
+      "contact_time_sec": 3.89
+    }
+  ]
+}

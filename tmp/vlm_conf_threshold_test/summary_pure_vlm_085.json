@@ -1,0 +1,30 @@
+[
+  {
+    "task_id": "e7d9fd35e21047ed94484cbab80fd318",
+    "video": "/data/lian/tennis_vitpose/analysis_tasks/e7d9fd35e21047ed94484cbab80fd318/original.mp4",
+    "stroke_time": 1.434,
+    "stroke_time_raw": null,
+    "stroke_time_peak": null,
+    "refine_method": null,
+    "contact_pick_mode": null,
+    "vlm_contact_time": null,
+    "vlm_contact_confidence": null,
+    "vlm_contact_trusted": null,
+    "vlm_contact_confidence_trust_threshold": null,
+    "preswing_time": null
+  },
+  {
+    "task_id": "45035403f8884c36aafe8e0635bc33dc",
+    "video": "/data/lian/tennis_vitpose/analysis_tasks/45035403f8884c36aafe8e0635bc33dc/original.mp4",
+    "stroke_time": 8.051,
+    "stroke_time_raw": null,
+    "stroke_time_peak": null,
+    "refine_method": null,
+    "contact_pick_mode": null,
+    "vlm_contact_time": null,
+    "vlm_contact_confidence": null,
+    "vlm_contact_trusted": null,
+    "vlm_contact_confidence_trust_threshold": null,
+    "preswing_time": null
+  }
+]

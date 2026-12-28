@@ -1,0 +1,357 @@
+{
+  "task_id": "28c66c3d3fe54d80b56426cd644c4620",
+  "video_path": "/app/analysis_tasks/28c66c3d3fe54d80b56426cd644c4620/analysis_input.mp4",
+  "fps": 30.0,
+  "refine_method": "pose+fusion",
+  "stroke_time": 1.1,
+  "stroke_time_raw": 1.133,
+  "stroke_time_peak": 1.133,
+  "candidate_count": 23,
+  "candidates": [
+    {
+      "rank": 1,
+      "time": 0.667,
+      "requested_time": 0.667,
+      "frame": 20,
+      "score": 0.2198,
+      "selected": false,
+      "image": "01_t0.667_score0.2198.jpg",
+      "signals": {
+        "pose_anchor": 0.0,
+        "extension": 0.8492,
+        "prepeak_speed": 0.0,
+        "energy_anchor": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "time": 0.7,
+      "requested_time": 0.7,
+      "frame": 21,
+      "score": 0.3453,
+      "selected": false,
+      "image": "02_t0.700_score0.3453.jpg",
+      "signals": {
+        "pose_anchor": 0.0,
+        "extension": 1.0,
+        "prepeak_speed": 0.4083,
+        "energy_anchor": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "time": 0.733,
+      "requested_time": 0.733,
+      "frame": 22,
+      "score": 0.324,
+      "selected": false,
+      "image": "03_t0.733_score0.3240.jpg",
+      "signals": {
+        "pose_anchor": 0.0,
+        "extension": 0.9414,
+        "prepeak_speed": 0.3792,
+        "energy_anchor": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "time": 0.767,
+      "requested_time": 0.767,
+      "frame": 23,
+      "score": 0.3033,
+      "selected": false,
+      "image": "04_t0.767_score0.3033.jpg",
+      "signals": {
+        "pose_anchor": 0.0,
+        "extension": 0.9928,
+        "prepeak_speed": 0.2188,
+        "energy_anchor": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "time": 0.8,
+      "requested_time": 0.8,
+      "frame": 24,
+      "score": 0.3235,
+      "selected": false,
+      "image": "05_t0.800_score0.3235.jpg",
+      "signals": {
+        "pose_anchor": 0.0,
+        "extension": 0.9017,
+        "prepeak_speed": 0.4256,
+        "energy_anchor": 0.0002
+      }
+    },
+    {
+      "rank": 6,
+      "time": 0.833,
+      "requested_time": 0.833,
+      "frame": 25,
+      "score": 0.2927,
+      "selected": false,
+      "image": "06_t0.833_score0.2927.jpg",
+      "signals": {
+        "pose_anchor": 0.0002,
+        "extension": 0.8761,
+        "prepeak_speed": 0.3102,
+        "energy_anchor": 0.0011
+      }
+    },
+    {
+      "rank": 7,
+      "time": 0.867,
+      "requested_time": 0.867,
+      "frame": 26,
+      "score": 0.3,
+      "selected": false,
+      "image": "07_t0.867_score0.3000.jpg",
+      "signals": {
+        "pose_anchor": 0.0015,
+        "extension": 0.7788,
+        "prepeak_speed": 0.4585,
+        "energy_anchor": 0.0046
+      }
+    },
+    {
+      "rank": 8,
+      "time": 0.9,
+      "requested_time": 0.9,
+      "frame": 27,
+      "score": 0.2292,
+      "selected": false,
+      "image": "08_t0.900_score0.2292.jpg",
+      "signals": {
+        "pose_anchor": 0.0095,
+        "extension": 0.7645,
+        "prepeak_speed": 0.1188,
+        "energy_anchor": 0.016
+      }
+    },
+    {
+      "rank": 9,
+      "time": 0.933,
+      "requested_time": 0.933,
+      "frame": 28,
+      "score": 0.2679,
+      "selected": false,
+      "image": "09_t0.933_score0.2679.jpg",
+      "signals": {
+        "pose_anchor": 0.0439,
+        "extension": 0.6875,
+        "prepeak_speed": 0.3121,
+        "energy_anchor": 0.0474
+      }
+    },
+    {
+      "rank": 10,
+      "time": 0.967,
+      "requested_time": 0.967,
+      "frame": 29,
+      "score": 0.2958,
+      "selected": false,
+      "image": "10_t0.967_score0.2958.jpg",
+      "signals": {
+        "pose_anchor": 0.1543,
+        "extension": 0.594,
+        "prepeak_speed": 0.3114,
+        "energy_anchor": 0.1225
+      }
+    },
+    {
+      "rank": 11,
+      "time": 1.0,
+      "requested_time": 1.0,
+      "frame": 30,
+      "score": 0.4332,
+      "selected": false,
+      "image": "11_t1.000_score0.4332.jpg",
+      "signals": {
+        "pose_anchor": 0.3841,
+        "extension": 0.4302,
+        "prepeak_speed": 0.663,
+        "energy_anchor": 0.2597
+      }
+    },
+    {
+      "rank": 12,
+      "time": 1.033,
+      "requested_time": 1.033,
+      "frame": 31,
+      "score": 0.484,
+      "selected": false,
+      "image": "12_t1.033_score0.4840.jpg",
+      "signals": {
+        "pose_anchor": 0.7066,
+        "extension": 0.3534,
+        "prepeak_speed": 0.2871,
+        "energy_anchor": 0.4667
+      }
+    },
+    {
+      "rank": 13,
+      "time": 1.067,
+      "requested_time": 1.067,
+      "frame": 32,
+      "score": 0.6552,
+      "selected": false,
+      "image": "13_t1.067_score0.6552.jpg",
+      "signals": {
+        "pose_anchor": 0.9651,
+        "extension": 0.2154,
+        "prepeak_speed": 0.6246,
+        "energy_anchor": 0.7175
+      }
+    },
+    {
+      "rank": 14,
+      "time": 1.1,
+      "requested_time": 1.1,
+      "frame": 33,
+      "score": 0.6568,
+      "selected": true,
+      "image": "14_t1.100_score0.6568_selected.jpg",
+      "signals": {
+        "pose_anchor": 0.9607,
+        "extension": 0.0,
+        "prepeak_speed": 0.7337,
+        "energy_anchor": 0.9204
+      }
+    },
+    {
+      "rank": 15,
+      "time": 1.133,
+      "requested_time": 1.133,
+      "frame": 34,
+      "score": 0.5852,
+      "selected": false,
+      "image": "15_t1.133_score0.5852.jpg",
+      "signals": {
+        "pose_anchor": 0.7066,
+        "extension": 0.1174,
+        "prepeak_speed": 0.609,
+        "energy_anchor": 1.0
+      }
+    },
+    {
+      "rank": 16,
+      "time": 1.167,
+      "requested_time": 1.167,
+      "frame": 35,
+      "score": 0.5704,
+      "selected": false,
+      "image": "16_t1.167_score0.5704.jpg",
+      "signals": {
+        "pose_anchor": 0.3753,
+        "extension": 0.3172,
+        "prepeak_speed": 0.9171,
+        "energy_anchor": 0.9157
+      }
+    },
+    {
+      "rank": 17,
+      "time": 1.2,
+      "requested_time": 1.2,
+      "frame": 36,
+      "score": 0.4129,
+      "selected": false,
+      "image": "17_t1.200_score0.4129.jpg",
+      "signals": {
+        "pose_anchor": 0.1494,
+        "extension": 0.4826,
+        "prepeak_speed": 0.5191,
+        "energy_anchor": 0.7103
+      }
+    },
+    {
+      "rank": 18,
+      "time": 1.233,
+      "requested_time": 1.233,
+      "frame": 37,
+      "score": 0.2642,
+      "selected": false,
+      "image": "18_t1.233_score0.2642.jpg",
+      "signals": {
+        "pose_anchor": 0.0439,
+        "extension": 0.5244,
+        "prepeak_speed": 0.1444,
+        "energy_anchor": 0.4667
+      }
+    },
+    {
+      "rank": 19,
+      "time": 1.267,
+      "requested_time": 1.267,
+      "frame": 38,
+      "score": 0.2815,
+      "selected": false,
+      "image": "19_t1.267_score0.2815.jpg",
+      "signals": {
+        "pose_anchor": 0.0091,
+        "extension": 0.6035,
+        "prepeak_speed": 0.3643,
+        "energy_anchor": 0.2545
+      }
+    },
+    {
+      "rank": 20,
+      "time": 1.3,
+      "requested_time": 1.3,
+      "frame": 39,
+      "score": 0.2628,
+      "selected": false,
+      "image": "20_t1.300_score0.2628.jpg",
+      "signals": {
+        "pose_anchor": 0.0014,
+        "extension": 0.5974,
+        "prepeak_speed": 0.4091,
+        "energy_anchor": 0.1194
+      }
+    },
+    {
+      "rank": 21,
+      "time": 1.333,
+      "requested_time": 1.333,
+      "frame": 40,
+      "score": 0.3227,
+      "selected": false,
+      "image": "21_t1.333_score0.3227.jpg",
+      "signals": {
+        "pose_anchor": 0.0002,
+        "extension": 0.7875,
+        "prepeak_speed": 0.5215,
+        "energy_anchor": 0.0474
+      }
+    },
+    {
+      "rank": 22,
+      "time": 1.367,
+      "requested_time": 1.367,
+      "frame": 41,
+      "score": 0.207,
+      "selected": false,
+      "image": "22_t1.367_score0.2070.jpg",
+      "signals": {
+        "pose_anchor": 0.0,
+        "extension": 0.7894,
+        "prepeak_speed": 0.0,
+        "energy_anchor": 0.0154
+      }
+    },
+    {
+      "rank": 23,
+      "time": 1.4,
+      "requested_time": 1.4,
+      "frame": 42,
+      "score": 0.2989,
+      "selected": false,
+      "image": "23_t1.400_score0.2989.jpg",
+      "signals": {
+        "pose_anchor": 0.0,
+        "extension": 0.6202,
+        "prepeak_speed": 0.65,
+        "energy_anchor": 0.0044
+      }
+    }
+  ]
+}
